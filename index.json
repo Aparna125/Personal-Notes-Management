@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "title": "Project decision making",
+    "description": "This is a note describing the minutes of meeting",
+    "tags": [
+      "work",
+      "meeting"
+    ],
+    "isPinned": false,
+    "isArchived": false
+  },
+  {
+    "id": 2,
+    "title": "Project Discussion",
+    "description": "This is a note discussing about the subject",
+    "tags": [
+      "work",
+      "discussion"
+    ],
+    "isPinned": false,
+    "isArchived": true
+  },
+  {
+    "id": 3,
+    "title": "Project Conclusion",
+    "description": "This is a note describing the conslusion",
+    "tags": [
+      "work",
+      "conslusion"
+    ],
+    "isPinned": true,
+    "isArchived": false
+  },
+  {
+    "id": 4,
+    "title": "Project End",
+    "description": "This is an end note",
+    "tags": [
+      "work",
+      "end"
+    ],
+    "isPinned": true,
+    "isArchived": true
+  }
+]
